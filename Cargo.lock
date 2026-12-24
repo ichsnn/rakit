@@ -108,11 +108,6 @@ dependencies = [
 [[package]]
 name = "rakit-os-win"
 version = "0.1.0"
-dependencies = [
- "serde",
- "tokio",
- "toml",
-]
 
 [[package]]
 name = "serde"
