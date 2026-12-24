@@ -1,6 +1,17 @@
-[package]
-name = "rakit"
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/os-win",
+    "crates/app",
+]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
+authors = ["Ichsan Nulmuhlis"]
 
-[dependencies]
+[workspace.dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "process", "io-util", "sync", "time"] }
+serde = { version = "1", feature = ["derive"] }
+toml = "0.8"
